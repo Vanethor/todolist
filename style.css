@@ -1,4 +1,4 @@
-/* Estilos generales */
+/* Estilos generales */ 
 * {
   margin: 0;
   padding: 0;
@@ -6,32 +6,33 @@
 }
 body {
   font-family: Arial, sans-serif;
-  background-color: #ffeef8; /* rosa muy suave */
-  color: #4d0033; /* rosa oscuro legible */
+  background-color: #f4f6f9; /* gris azulado muy claro */
+  color: #2c3e50; /* azul grisáceo oscuro */
 }
 .container {
   max-width: 800px;
   margin: 0 auto;
   padding: 20px;
 }
+
 /* Estilos para formularios */
 .form-container {
-  background: #fff0f8; /* rosa pastel */
+  background: #e9eff5; /* azul pastel suave */
   padding: 30px;
   border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(255, 182, 193, 0.3); /* sombra rosada */
+  box-shadow: 0 2px 10px rgba(44, 62, 80, 0.15); /* sombra gris azulada */
   margin-bottom: 20px;
 }
 .form-container h2 {
   margin-bottom: 20px;
-  color: #d6336c; /* rosa fuerte */
+  color: #3a5f85; /* azul elegante */
   text-align: center;
 }
 input, textarea {
   width: 100%;
   padding: 12px;
   margin-bottom: 15px;
-  border: 1px solid #f7c6d5; /* borde rosado suave */
+  border: 1px solid #c2d1de; /* borde gris azulado */
   border-radius: 4px;
   font-size: 16px;
 }
@@ -42,7 +43,7 @@ textarea {
 button {
   width: 100%;
   padding: 12px;
-  background-color: #ff66a3; /* rosa brillante */
+  background-color: #3a5f85; /* azul sobrio */
   color: white;
   border: none;
   border-radius: 4px;
@@ -51,18 +52,19 @@ button {
   transition: background-color 0.3s;
 }
 button:hover {
-  background-color: #e0558f; /* rosa más oscuro */
+  background-color: #2d4c6b; /* azul más oscuro */
 }
+
 /* Estilos para la cabecera de tareas */
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 30px;
-  background: #fff0f8; /* rosa pastel */
+  background: #e9eff5; /* azul pastel */
   padding: 20px;
   border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(255, 182, 193, 0.3);
+  box-shadow: 0 2px 10px rgba(44, 62, 80, 0.15);
 }
 .user-info {
   display: flex;
@@ -72,25 +74,26 @@ button:hover {
 .logout-btn {
   width: auto;
   padding: 8px 16px;
-  background-color: #4d94ff; /* rosa fuerte */
+  background-color: #3a5f85; /* azul sobrio */
   font-size: 14px;
 }
 .logout-btn:hover {
-  background-color: #3c82c0;
+  background-color: #2d4c6b;
 }
+
 /* Estilos para las tareas */
 .tasks-container {
-  background: #fff0f8; /* rosa pastel */
+  background: #e9eff5; /* azul pastel */
   padding: 30px;
   border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(255, 182, 193, 0.3);
+  box-shadow: 0 2px 10px rgba(44, 62, 80, 0.15);
 }
 .task-item {
-  border: 1px solid #c6e4f7;
+  border: 1px solid #c2d1de;
   border-radius: 4px;
   padding: 15px;
   margin-bottom: 10px;
-  background: #ffe6f2; /* rosa muy suave */
+  background: #f4f6f9; /* gris azulado claro */
 }
 .task-item.completed {
   opacity: 0.6;
@@ -99,10 +102,10 @@ button:hover {
 .task-title {
   font-weight: bold;
   margin-bottom: 5px;
-  color: #7aaacc; /* rosa fuerte */
+  color: #3a5f85; /* azul medio */
 }
 .task-description {
-  color: #993366; /* rosa oscuro */
+  color: #2c3e50; /* azul grisáceo oscuro */
   margin-bottom: 10px;
 }
 .task-actions {
@@ -115,17 +118,18 @@ button:hover {
   font-size: 12px;
 }
 .complete-btn {
-  background-color: #ff99cc; /* rosa cute */
+  background-color: #6b8ba4; /* azul gris medio */
 }
 .complete-btn:hover {
-  background-color: #ff66a3;
+  background-color: #567187;
 }
 .delete-btn {
-  background-color: #ff4d94; /* rosa fuerte */
+  background-color: #a84a4a; /* rojo apagado para contraste */
 }
 .delete-btn:hover {
-  background-color: #e04487;
+  background-color: #8c3c3c;
 }
+
 /* Mensajes */
 .message {
   padding: 10px;
@@ -134,18 +138,19 @@ button:hover {
   text-align: center;
 }
 .message.success {
-  background-color: #ffd6e8; /* rosa suave */
-  color: #b30059; /* rosa oscuro */
-  border: 1px solid #ff99cc;
+  background-color: #d6e4f0; /* azul muy suave */
+  color: #2c3e50; /* azul grisáceo oscuro */
+  border: 1px solid #9eb7cc;
 }
 .message.error {
-  background-color: #ffb3d9; /* rosa más intenso */
-  color: #800040; /* rosa muy oscuro */
-  border: 1px solid #ff66a3;
+  background-color: #f2d6d6; /* rojo pastel */
+  color: #5a2e2e;
+  border: 1px solid #c98c8c;
 }
+
 /* Enlaces */
 a {
-  color: #ff66a3; /* rosa brillante */
+  color: #3a5f85; /* azul sobrio */
   text-decoration: none;
 }
 a:hover {
